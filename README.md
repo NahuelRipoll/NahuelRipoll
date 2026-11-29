@@ -61,8 +61,6 @@
   con datos históricos y predicción de posiciones | FastAPI · React · Python · scikit-learn |
   | [Superstore Sales EDA](https://github.com/NahuelRipoll/superstore-sales-eda) | Análisis exploratorio de ventas
   retail: rentabilidad, descuentos y tendencias | Python · pandas · seaborn |
-  | [Telco Churn Prediction](https://github.com/NahuelRipoll/telco-churn-prediction) | Predicción de churn con XGBoost,
-  SMOTE, cross-validation y API REST | Python · scikit-learn · XGBoost · FastAPI |
 
   ---
 
