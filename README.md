@@ -1,6 +1,6 @@
 # Hola, soy Nahuel
 
-**Analista de datos y desarrollador full stack** en Mendoza, Argentina. Actualmente curso **AI Engineering en Coderhouse**.
+**Analista de datos y desarrollador full stack** en Mendoza, Argentina.
 
 Desarrollo dashboards, aplicaciones web y automatizaciones. Con FinanzasBot, apliqué IA generativa al registro de gastos e ingresos desde Telegram.
 
